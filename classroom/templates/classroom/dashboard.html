@@ -1,0 +1,101 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | DataSphere</title>
+    <link rel="stylesheet" href="{% static 'classroom/style.css' %}">
+</head>
+
+<body class="auth-page">
+
+    <nav class="navbar">
+        <div class="logo">Data<span>Sphere</span></div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <form method="POST" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit" class="dashboard-logout">Logout</button>
+            </form>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <section class="dashboard-welcome">
+            <p class="hero-tag">STUDENT DASHBOARD</p>
+
+            <h1>
+                Welcome back,
+                <span>{{ request.user.first_name|default:request.user.username }}</span>!
+            </h1>
+
+            <p>Continue exploring the world of Data Science.</p>
+        </section>
+
+        <section class="dashboard-profile">
+            <div>
+                <h2>My Profile</h2>
+
+                <p><strong>Full Name:</strong>
+                    {{ request.user.first_name }} {{ request.user.last_name }}
+                </p>
+
+                <p><strong>Username:</strong> {{ request.user.username }}</p>
+                <p><strong>Email:</strong> {{ request.user.email }}</p>
+            </div>
+
+            <div class="profile-icon">
+                {{ request.user.first_name|first|upper|default:request.user.username|first|upper }}
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <h2>My Learning Modules</h2>
+            <p>Choose a module and continue your learning journey.</p>
+
+            <div class="dashboard-modules">
+
+                <div class="dashboard-module">
+                    <span>MODULE 01</span>
+                    <h3>Introduction to Data Science</h3>
+
+                    <p>
+                        Understand Data Science concepts, lifecycle,
+                        types of data and real-world applications.
+                    </p>
+
+                    <a href="{% url 'module1' %}">
+                        Start Learning →
+                    </a>
+                </div>
+
+                <div class="dashboard-module">
+                    <span>MODULE 02</span>
+                    <h3>Python for Data Science</h3>
+
+                    <p>
+                        Explore Python programming, NumPy arrays
+                        and Pandas for data analysis.
+                    </p>
+
+                    <a href="{% url 'module2' %}">
+                        Start Learning →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 DataSphere | Learn Data. Discover Insights.</p>
+    </footer>
+
+</body>
+</html>

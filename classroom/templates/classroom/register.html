@@ -1,0 +1,100 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | DataSphere</title>
+    <link rel="stylesheet" href="{% static 'classroom/style.css' %}">
+</head>
+
+<body class="auth-page">
+
+    <nav class="navbar">
+        <div class="logo">Data<span>Sphere</span></div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="{% url 'login' %}">Login</a>
+        </div>
+    </nav>
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <p class="hero-tag">JOIN DATASPHERE</p>
+                <h1>Create Your <span>Account</span></h1>
+                <p>Start your Data Science learning journey today.</p>
+            </div>
+
+            <form method="POST" class="auth-form">
+                {% csrf_token %}
+
+                {% if form.non_field_errors %}
+                    <div class="form-errors">
+                        {{ form.non_field_errors }}
+                    </div>
+                {% endif %}
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="{{ form.first_name.id_for_label }}">First Name</label>
+                        {{ form.first_name }}
+                        {{ form.first_name.errors }}
+                    </div>
+
+                    <div class="form-group">
+                        <label for="{{ form.last_name.id_for_label }}">Last Name</label>
+                        {{ form.last_name }}
+                        {{ form.last_name.errors }}
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="{{ form.email.id_for_label }}">Email Address</label>
+                    {{ form.email }}
+                    {{ form.email.errors }}
+                </div>
+
+                <div class="form-group">
+                    <label for="{{ form.username.id_for_label }}">Username</label>
+                    {{ form.username }}
+                    {{ form.username.errors }}
+                </div>
+
+                <div class="form-group">
+                    <label for="{{ form.password1.id_for_label }}">Password</label>
+                    {{ form.password1 }}
+                    {{ form.password1.errors }}
+                </div>
+
+                <div class="form-group">
+                    <label for="{{ form.password2.id_for_label }}">Confirm Password</label>
+                    {{ form.password2 }}
+                    {{ form.password2.errors }}
+                </div>
+
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="{% url 'login' %}">Login here</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 DataSphere | Learn Data. Discover Insights.</p>
+    </footer>
+
+</body>
+</html>

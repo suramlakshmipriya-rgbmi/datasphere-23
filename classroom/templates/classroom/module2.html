@@ -1,0 +1,555 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 2 | Python for Data Science</title>
+    <link rel="stylesheet" href="{% static 'classroom/style.css' %}">
+</head>
+
+<body class="lesson-page">
+
+<nav class="navbar">
+    <h2 class="logo">DataSphere<span>.</span></h2>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="{% url 'module1' %}">Module 1</a>
+        <a href="#quiz">Knowledge Check</a>
+    </div>
+</nav>
+
+<div class="lesson-layout">
+
+    <aside class="lesson-sidebar">
+        <p class="sidebar-label">YOUR LEARNING PATH</p>
+        <h3>Python for Data Science</h3>
+
+        <div class="course-progress">
+            <span>MODULE 02</span>
+            <strong>Programming</strong>
+        </div>
+
+        <a href="#overview">01. Introduction</a>
+        <a href="#basics">02. Python Basics</a>
+        <a href="#collections">03. Collections</a>
+        <a href="#numpy">04. NumPy</a>
+        <a href="#pandas">05. Pandas</a>
+        <a href="#comparison">06. Comparison</a>
+        <a href="#applications">07. Applications</a>
+        <a href="#quiz">08. Knowledge Check</a>
+    </aside>
+
+    <main class="lesson-main">
+
+        <p class="lesson-breadcrumb">DataSphere / Learning Modules / Module 02</p>
+
+        <header class="lesson-heading">
+            <span class="lesson-tag">MODULE 02 · PROGRAMMING</span>
+            <h1>Python for <span>Data Science</span></h1>
+            <p>
+                Discover how Python, NumPy and Pandas help us
+                process information, perform calculations and
+                uncover meaningful insights from data.
+            </p>
+        </header>
+
+        <!-- SECTION 1 -->
+        <section class="modern-lesson-card" id="overview">
+            <span class="lesson-tag">01 · GETTING STARTED</span>
+            <h2>Introduction to Python</h2>
+
+            <p>
+                Python is a high-level, interpreted and general-purpose
+                programming language. It is popular because its syntax
+                is simple, readable and easy to understand.
+            </p>
+
+            <p>
+                In Data Science, Python is used to collect, process,
+                analyze and visualize data. It also provides powerful
+                libraries for Artificial Intelligence and Machine Learning.
+            </p>
+
+            <div class="lesson-highlight">
+                <strong>Why Python?</strong>
+                <div class="lesson-grid">
+                    <div class="lesson-info-card">
+                        <h3>Easy to Learn</h3>
+                        <p>Simple syntax makes programming easier for beginners.</p>
+                    </div>
+                    <div class="lesson-info-card">
+                        <h3>Rich Libraries</h3>
+                        <p>Libraries provide ready-made tools for data analysis.</p>
+                    </div>
+                    <div class="lesson-info-card">
+                        <h3>Versatile</h3>
+                        <p>Used in automation, AI, web development and analytics.</p>
+                    </div>
+                    <div class="lesson-info-card">
+                        <h3>Open Source</h3>
+                        <p>Free to use and supported by a large community.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="modern-lesson-card" id="basics">
+            <span class="lesson-tag">02 · FUNDAMENTALS</span>
+            <h2>Python Basics</h2>
+
+            <p>
+                Before analyzing data, we need to understand how
+                Python stores and processes information.
+            </p>
+
+            <h3>Variables</h3>
+            <p>
+                A variable is a named storage location used to hold
+                information. Python automatically identifies its data type.
+            </p>
+
+            <div class="lesson-code">
+                <div class="code-header">PYTHON · VARIABLES</div>
+<pre><code>student = "Priya"
+age = 20
+marks = 95.5
+
+print(student)
+print(age)
+print(marks)</code></pre>
+            </div>
+
+            <h3>Common Data Types</h3>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Integer (int)</h3>
+                    <p>Stores whole numbers.</p>
+                    <code>age = 20</code>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Float</h3>
+                    <p>Stores decimal numbers.</p>
+                    <code>marks = 95.5</code>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>String (str)</h3>
+                    <p>Stores text values.</p>
+                    <code>name = "Priya"</code>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Boolean (bool)</h3>
+                    <p>Stores True or False.</p>
+                    <code>passed = True</code>
+                </div>
+            </div>
+
+            <h3>Operators</h3>
+            <p>
+                Operators are symbols used to perform operations
+                on values and variables.
+            </p>
+
+            <div class="lesson-code">
+                <div class="code-header">PYTHON · OPERATORS</div>
+<pre><code>a = 10
+b = 5
+
+print(a + b)  # Addition: 15
+print(a - b)  # Subtraction: 5
+print(a * b)  # Multiplication: 50
+print(a / b)  # Division: 2.0</code></pre>
+            </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="modern-lesson-card" id="collections">
+            <span class="lesson-tag">03 · STORING DATA</span>
+            <h2>Python Collections</h2>
+
+            <p>
+                Collections allow us to store multiple values
+                in a single variable.
+            </p>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>List</h3>
+                    <p>Ordered and changeable collection.</p>
+                    <code>marks = [85, 90, 95]</code>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Tuple</h3>
+                    <p>Ordered and unchangeable collection.</p>
+                    <code>values = (10, 20, 30)</code>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Set</h3>
+                    <p>Stores unique values.</p>
+                    <code>numbers = {1, 2, 3}</code>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Dictionary</h3>
+                    <p>Stores data as key-value pairs.</p>
+                    <code>student = {"name": "Priya"}</code>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section class="modern-lesson-card" id="numpy">
+            <span class="lesson-tag">04 · DATA ANALYSIS LIBRARY</span>
+            <h2>Introduction to NumPy</h2>
+
+            <p>
+                NumPy stands for Numerical Python. It is a Python
+                library used for numerical computing and working
+                with multidimensional arrays.
+            </p>
+
+            <h3>What is an Array?</h3>
+            <p>
+                An array stores multiple values of the same data type
+                in an organized structure. NumPy arrays make numerical
+                calculations efficient.
+            </p>
+
+            <div class="lesson-code">
+                <div class="code-header">PYTHON · NUMPY ARRAY</div>
+<pre><code>import numpy as np
+
+marks = np.array([85, 90, 78, 95])
+
+print(marks)
+print(np.mean(marks))
+print(np.max(marks))
+print(np.min(marks))</code></pre>
+            </div>
+
+            <div class="lesson-highlight">
+                <strong>Expected Output</strong>
+<pre><code>[85 90 78 95]
+87.0
+95
+78</code></pre>
+            </div>
+
+            <h3>Important NumPy Functions</h3>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>mean()</h3>
+                    <p>Calculates the average value.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>max()</h3>
+                    <p>Returns the largest value.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>min()</h3>
+                    <p>Returns the smallest value.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>sum()</h3>
+                    <p>Calculates the total of values.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 -->
+        <section class="modern-lesson-card" id="pandas">
+            <span class="lesson-tag">05 · DATA MANIPULATION</span>
+            <h2>Introduction to Pandas</h2>
+
+            <p>
+                Pandas is a Python library used for data manipulation
+                and analysis. It provides tools to organize, clean,
+                filter and analyze structured data.
+            </p>
+
+            <h3>Series and DataFrame</h3>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Series</h3>
+                    <p>A one-dimensional labelled data structure.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>DataFrame</h3>
+                    <p>A two-dimensional table with rows and columns.</p>
+                </div>
+            </div>
+
+            <h3>Example: Creating a DataFrame</h3>
+
+            <div class="lesson-code">
+                <div class="code-header">PYTHON · PANDAS</div>
+<pre><code>import pandas as pd
+
+data = {
+    "Name": ["Anu", "Ravi", "Priya"],
+    "Marks": [85, 90, 95]
+}
+
+df = pd.DataFrame(data)
+
+print(df)</code></pre>
+            </div>
+
+            <div class="lesson-highlight">
+                <strong>Expected Output</strong>
+<pre><code>    Name  Marks
+0    Anu     85
+1   Ravi     90
+2  Priya     95</code></pre>
+            </div>
+
+            <h3>Data Cleaning and Filtering</h3>
+            <p>
+                Real-world datasets may contain missing or unwanted
+                information. Pandas provides functions to prepare
+                data before analysis.
+            </p>
+
+            <div class="lesson-code">
+                <div class="code-header">PYTHON · DATA OPERATIONS</div>
+<pre><code># Display first five rows
+df.head()
+
+# Display dataset information
+df.info()
+
+# Find missing values
+df.isnull()
+
+# Select students with marks above 85
+df[df["Marks"] > 85]</code></pre>
+            </div>
+        </section>
+
+        <!-- SECTION 6 -->
+        <section class="modern-lesson-card" id="comparison">
+            <span class="lesson-tag">06 · UNDERSTANDING THE DIFFERENCE</span>
+            <h2>NumPy vs Pandas</h2>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>NumPy</h3>
+                    <p><strong>Main purpose:</strong> Numerical computing.</p>
+                    <p><strong>Structure:</strong> Arrays and matrices.</p>
+                    <p><strong>Used for:</strong> Mathematical operations.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Pandas</h3>
+                    <p><strong>Main purpose:</strong> Data manipulation.</p>
+                    <p><strong>Structure:</strong> Series and DataFrames.</p>
+                    <p><strong>Used for:</strong> Cleaning and analyzing datasets.</p>
+                </div>
+            </div>
+
+            <div class="lesson-highlight">
+                <strong>Remember:</strong>
+                NumPy focuses on numerical calculations, while
+                Pandas focuses on handling and analyzing structured data.
+            </div>
+        </section>
+
+        <!-- SECTION 7 -->
+        <section class="modern-lesson-card" id="applications">
+            <span class="lesson-tag">07 · REAL-WORLD USE</span>
+            <h2>Applications in Data Science</h2>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Healthcare</h3>
+                    <p>Analyze medical records and patient datasets.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Banking</h3>
+                    <p>Study transactions and detect unusual patterns.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>E-commerce</h3>
+                    <p>Understand customer behaviour and product trends.</p>
+                </div>
+                <div class="lesson-info-card">
+                    <h3>Education</h3>
+                    <p>Analyze student performance and learning patterns.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="modern-quiz" id="quiz">
+            <span class="lesson-tag">08 · TEST YOUR KNOWLEDGE</span>
+            <h2>Knowledge Check</h2>
+            <p>Answer these five questions to check what you have learned.</p>
+
+            <div id="quiz-area">
+                <p id="question-number"></p>
+                <h3 id="question-text"></h3>
+                <div id="quiz-options"></div>
+                <p id="quiz-feedback"></p>
+                <button type="button" id="next-question" style="display:none;">
+                    Next Question →
+                </button>
+            </div>
+
+            <div id="quiz-result" style="display:none;">
+                <h3>Quiz Completed!</h3>
+                <p id="final-score"></p>
+                <button type="button" id="retry-quiz">Try Again</button>
+            </div>
+        </section>
+
+        <div class="lesson-bottom-nav">
+            <a href="{% url 'module1' %}">← Previous Module</a>
+            <a href="/">Back to Home →</a>
+        </div>
+
+    </main>
+</div>
+
+<footer class="footer">
+    <p>© 2026 DataSphere | Learn Data. Discover Insights.</p>
+</footer>
+
+<script>
+const questions = [
+    {
+        question: "1. Which programming language is widely used in Data Science?",
+        options: ["HTML", "Python", "CSS", "XML"],
+        answer: 1,
+        explanation: "Correct! Python is widely used because of its simple syntax and powerful libraries."
+    },
+    {
+        question: "2. Which data type stores True or False?",
+        options: ["Integer", "String", "Boolean", "Float"],
+        answer: 2,
+        explanation: "Correct! Boolean values represent True or False."
+    },
+    {
+        question: "3. What does NumPy mainly help us with?",
+        options: ["Web design", "Numerical calculations", "Video editing", "Database login"],
+        answer: 1,
+        explanation: "Correct! NumPy is designed for numerical computing and array operations."
+    },
+    {
+        question: "4. Which Pandas structure contains rows and columns?",
+        options: ["Tuple", "Array", "DataFrame", "Set"],
+        answer: 2,
+        explanation: "Correct! A DataFrame is a two-dimensional structure containing rows and columns."
+    },
+    {
+        question: "5. Which Pandas function displays the first five rows?",
+        options: ["df.head()", "df.sum()", "df.max()", "df.mean()"],
+        answer: 0,
+        explanation: "Correct! df.head() displays the first five rows by default."
+    }
+];
+
+let currentQuestion = 0;
+let score = 0;
+let answered = false;
+
+const questionNumber = document.getElementById("question-number");
+const questionText = document.getElementById("question-text");
+const optionsContainer = document.getElementById("quiz-options");
+const feedback = document.getElementById("quiz-feedback");
+const nextButton = document.getElementById("next-question");
+const quizArea = document.getElementById("quiz-area");
+const resultArea = document.getElementById("quiz-result");
+
+function showQuestion() {
+    answered = false;
+    const q = questions[currentQuestion];
+
+    questionNumber.textContent =
+        "QUESTION " + (currentQuestion + 1) + " OF " + questions.length;
+
+    questionText.textContent = q.question;
+    optionsContainer.innerHTML = "";
+    feedback.textContent = "";
+    nextButton.style.display = "none";
+
+    q.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = option;
+        button.className = "quiz-option";
+
+        button.addEventListener("click", () => checkAnswer(index, button));
+
+        optionsContainer.appendChild(button);
+    });
+}
+
+function checkAnswer(selected, selectedButton) {
+    if (answered) return;
+
+    answered = true;
+    const q = questions[currentQuestion];
+    const buttons = optionsContainer.querySelectorAll("button");
+
+    buttons.forEach((button, index) => {
+        button.disabled = true;
+
+        if (index === q.answer) {
+            button.style.borderColor = "#22c55e";
+            button.style.color = "#22c55e";
+        }
+    });
+
+    if (selected === q.answer) {
+        score++;
+        feedback.textContent = "Correct! " + q.explanation;
+        feedback.style.color = "#22c55e";
+    } else {
+        selectedButton.style.borderColor = "#ef4444";
+        selectedButton.style.color = "#ef4444";
+        feedback.textContent = "Not quite. " + q.explanation;
+        feedback.style.color = "#ef4444";
+    }
+
+    nextButton.style.display = "inline-block";
+
+    if (currentQuestion === questions.length - 1) {
+        nextButton.textContent = "View Results";
+    }
+}
+
+nextButton.addEventListener("click", () => {
+    currentQuestion++;
+
+    if (currentQuestion < questions.length) {
+        showQuestion();
+    } else {
+        quizArea.style.display = "none";
+        resultArea.style.display = "block";
+
+        document.getElementById("final-score").textContent =
+            "You scored " + score + " out of " + questions.length + "!";
+    }
+});
+
+document.getElementById("retry-quiz").addEventListener("click", () => {
+    currentQuestion = 0;
+    score = 0;
+    quizArea.style.display = "block";
+    resultArea.style.display = "none";
+    nextButton.textContent = "Next Question →";
+    showQuestion();
+});
+
+showQuestion();
+</script>
+
+<script src="{% static 'classroom/script.js' %}"></script>
+
+</body>
+</html>

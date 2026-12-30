@@ -1,0 +1,77 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | DataSphere</title>
+    <link rel="stylesheet" href="{% static 'classroom/style.css' %}">
+</head>
+
+<body class="auth-page">
+
+    <nav class="navbar">
+        <div class="logo">Data<span>Sphere</span></div>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="{% url 'register' %}">Register</a>
+        </div>
+    </nav>
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <p class="hero-tag">WELCOME BACK</p>
+                <h1>Student <span>Login</span></h1>
+                <p>Continue your Data Science learning journey.</p>
+            </div>
+
+            <form method="POST" class="auth-form">
+                {% csrf_token %}
+
+                {% if form.non_field_errors %}
+                    <div class="form-errors">
+                        {{ form.non_field_errors }}
+                    </div>
+                {% endif %}
+
+                <div class="form-group">
+                    <label for="{{ form.username.id_for_label }}">
+                        Username
+                    </label>
+                    {{ form.username }}
+                    {{ form.username.errors }}
+                </div>
+
+                <div class="form-group">
+                    <label for="{{ form.password.id_for_label }}">
+                        Password
+                    </label>
+                    {{ form.password }}
+                    {{ form.password.errors }}
+                </div>
+
+                <button type="submit" class="auth-button">
+                    Login to DataSphere
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="{% url 'register' %}">Create an account</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 DataSphere | Learn Data. Discover Insights.</p>
+    </footer>
+
+</body>
+</html>

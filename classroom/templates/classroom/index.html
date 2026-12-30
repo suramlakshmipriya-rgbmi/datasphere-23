@@ -1,0 +1,137 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataSphere | Interactive Data Science Classroom</title>
+    <link rel="stylesheet" href="{% static 'classroom/style.css' %}">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <h2 class="logo">DataSphere<span>.</span></h2>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="#modules">Learning Modules</a>
+            <a href="#about">About</a>
+            <a href="{% url 'login' %}">Login</a>
+            <a href="{% url 'register' %}">Register</a>
+        </div>
+
+        <a href="#modules" class="nav-btn">Start Learning</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tagline">YOUR INTERACTIVE LEARNING SPACE</p>
+
+            <h1>
+                Discover the World of
+                <span>Data Science.</span>
+            </h1>
+
+            <p class="description">
+                Learn how to transform raw data into meaningful
+                insights through interactive lessons and practical
+                demonstrations.
+            </p>
+
+            <a href="#modules" class="main-btn">
+                Explore Modules →
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="data-card">
+                <div class="card-heading">Data Overview</div>
+                <div class="chart-icon">📊</div>
+                <h2>Explore Data.</h2>
+                <p>Discover patterns. Find insights.</p>
+
+                <div class="chart-bars">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- LEARNING MODULES -->
+    <section class="modules" id="modules">
+
+        <p class="tagline">START YOUR JOURNEY</p>
+        <h2>Explore Learning Modules</h2>
+
+        <p class="section-description">
+            Build your knowledge step by step.
+        </p>
+
+        <div class="module-container">
+
+            <!-- MODULE 1 -->
+            <div class="module-card">
+                <span class="module-number">MODULE 01</span>
+                <div class="module-icon">🔍</div>
+
+                <h3>Introduction to Data Science</h3>
+
+                <p>
+                    Understand data science, its lifecycle,
+                    importance and real-world applications.
+                </p>
+
+                <a href="{% url 'module1' %}" class="module-link">
+                    Explore Module →
+                </a>
+            </div>
+
+            <!-- MODULE 2 -->
+            <div class="module-card">
+                <span class="module-number">MODULE 02</span>
+                <div class="module-icon">🐍</div>
+
+                <h3>Python for Data Science</h3>
+
+                <p>
+                    Discover Python, NumPy and Pandas
+                    through beginner-friendly examples.
+                </p>
+
+                <a href="{% url 'module2' %}" class="module-link">
+                    Explore Module →
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2>Learn. Practice. Discover.</h2>
+
+        <p>
+            DataSphere makes learning data science
+            simple, practical and interactive.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 DataSphere | Interactive Data Science Classroom</p>
+    </footer>
+
+    <script src="{% static 'classroom/script.js' %}"></script>
+
+</body>
+</html>

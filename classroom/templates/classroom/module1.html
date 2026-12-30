@@ -1,0 +1,459 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1 | DataSphere</title>
+    <link rel="stylesheet" href="{% static 'classroom/style.css' %}">
+</head>
+
+<body class="lesson-page">
+
+<nav class="navbar">
+    <h2 class="logo">DataSphere<span>.</span></h2>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="#overview">Lessons</a>
+        <a href="#quiz">Quiz</a>
+        <a href="{% url 'module2' %}">Next Module →</a>
+    </div>
+</nav>
+
+<div class="lesson-layout">
+
+    <aside class="lesson-sidebar">
+        <p class="sidebar-label">YOUR LEARNING PATH</p>
+        <h3>Data Science Fundamentals</h3>
+
+        <p class="sidebar-label">MODULE 01</p>
+        <a href="#overview" class="active">01 · Introduction</a>
+        <a href="#importance">02 · Importance</a>
+        <a href="#lifecycle">03 · Lifecycle</a>
+        <a href="#types">04 · Types of Data</a>
+        <a href="#techniques">05 · Techniques</a>
+        <a href="#applications">06 · Applications</a>
+        <a href="#quiz">07 · Knowledge Check</a>
+
+        <div class="course-progress">
+            <p>YOUR COURSE</p>
+            <strong>2 Learning Modules</strong>
+            <p>Explore both modules and test your knowledge.</p>
+        </div>
+    </aside>
+
+    <main class="lesson-main">
+
+        <p class="lesson-breadcrumb">Home / Learning Modules / Module 01</p>
+
+        <header class="lesson-heading">
+            <span class="lesson-tag">MODULE 01 · FUNDAMENTALS</span>
+            <h1>Introduction to <span>Data Science</span></h1>
+            <p>
+                Discover how raw information becomes meaningful knowledge.
+                Learn the fundamentals, methods, lifecycle and applications
+                of Data Science in the modern world.
+            </p>
+        </header>
+
+        <section class="modern-lesson-card" id="overview">
+            <h2>01. What is Data Science?</h2>
+
+            <p>
+                Data Science is an interdisciplinary field that uses
+                mathematics, statistics, programming and analytical
+                techniques to collect, process and interpret data.
+            </p>
+
+            <p>
+                Its main purpose is to extract meaningful insights
+                from large amounts of information and support
+                better decision-making.
+            </p>
+
+            <div class="lesson-highlight">
+                <strong>Think of a real-world example:</strong>
+                An online shopping platform studies customer purchases
+                to understand their interests and recommend products
+                they may want to buy.
+            </div>
+
+            <h3>Four important components</h3>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Statistics</h3>
+                    <p>Helps understand data, identify patterns and measure relationships.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Mathematics</h3>
+                    <p>Provides the foundation for calculations, algorithms and models.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Programming</h3>
+                    <p>Uses languages such as Python to process and analyze data.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Domain Knowledge</h3>
+                    <p>Helps interpret results in a particular field or industry.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="modern-lesson-card" id="importance">
+            <h2>02. Why is Data Science Important?</h2>
+
+            <p>
+                Organizations generate enormous amounts of data every day.
+                Data Science helps convert this information into useful
+                insights that improve planning and performance.
+            </p>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Better Decisions</h3>
+                    <p>Supports decisions using evidence and data instead of guesswork.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Pattern Discovery</h3>
+                    <p>Identifies hidden trends and relationships within datasets.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Future Predictions</h3>
+                    <p>Uses historical information to estimate possible future outcomes.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Improved Efficiency</h3>
+                    <p>Helps organizations optimize operations and reduce unnecessary costs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="modern-lesson-card" id="lifecycle">
+            <h2>03. Data Science Lifecycle</h2>
+
+            <p>
+                A Data Science project follows a sequence of stages.
+                Each stage contributes to transforming raw data into
+                a useful solution.
+            </p>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>01. Data Collection</h3>
+                    <p>Gather information from databases, surveys, websites and sensors.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>02. Data Cleaning</h3>
+                    <p>Remove duplicate records, correct errors and handle missing values.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>03. Data Analysis</h3>
+                    <p>Explore datasets and identify useful patterns and relationships.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>04. Model Building</h3>
+                    <p>Develop statistical or machine learning models to solve a problem.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>05. Evaluation</h3>
+                    <p>Measure model performance and check whether the solution is reliable.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>06. Deployment</h3>
+                    <p>Make the completed solution available for practical use.</p>
+                </div>
+            </div>
+
+            <div class="lesson-highlight">
+                <strong>Remember:</strong>
+                Data Collection → Data Cleaning → Data Analysis →
+                Model Building → Evaluation → Deployment.
+            </div>
+        </section>
+
+        <section class="modern-lesson-card" id="types">
+            <h2>04. Types of Data</h2>
+
+            <p>
+                Data can be classified according to how it is organized
+                and stored. Two major categories are structured and
+                unstructured data.
+            </p>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Structured Data</h3>
+                    <p>
+                        Data organized in a predefined format, usually
+                        rows and columns.
+                    </p>
+                    <p><strong>Examples:</strong> Excel sheets, SQL tables,
+                    student records and banking transactions.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Unstructured Data</h3>
+                    <p>
+                        Data that does not follow a fixed tabular structure.
+                    </p>
+                    <p><strong>Examples:</strong> Images, videos, audio files,
+                    emails and social media posts.</p>
+                </div>
+            </div>
+
+            <div class="lesson-highlight">
+                A student database containing names and marks is structured
+                data, while a classroom photograph is unstructured data.
+            </div>
+        </section>
+
+        <section class="modern-lesson-card" id="techniques">
+            <h2>05. Major Data Science Techniques</h2>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Data Mining</h3>
+                    <p>Discovering useful patterns and relationships in large datasets.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Machine Learning</h3>
+                    <p>Building systems that learn patterns from data and make predictions.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Data Visualization</h3>
+                    <p>Presenting information through charts, graphs and dashboards.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Statistical Analysis</h3>
+                    <p>Using statistical methods to interpret information and test ideas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="modern-lesson-card" id="applications">
+            <h2>06. Applications of Data Science</h2>
+
+            <div class="lesson-grid">
+                <div class="lesson-info-card">
+                    <h3>Healthcare</h3>
+                    <p>Medical image analysis, research and patient-data analysis.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Banking</h3>
+                    <p>Fraud detection, financial forecasting and risk assessment.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>E-commerce</h3>
+                    <p>Product recommendations and customer behaviour analysis.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Education</h3>
+                    <p>Student performance analysis and personalized learning.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Transportation</h3>
+                    <p>Traffic prediction, route optimization and demand forecasting.</p>
+                </div>
+
+                <div class="lesson-info-card">
+                    <h3>Agriculture</h3>
+                    <p>Crop monitoring, weather analysis and yield prediction.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="modern-quiz" id="quiz">
+            <span class="lesson-tag">MODULE 01 ASSESSMENT</span>
+            <h2>Test Your Knowledge</h2>
+            <p id="quiz-progress">Question 1 of 5</p>
+
+            <div id="question-area">
+                <h3 id="question-text"></h3>
+                <div id="answer-options"></div>
+                <p id="quiz-result" aria-live="polite"></p>
+                <button type="button" id="next-question" style="display:none;">
+                    Next Question →
+                </button>
+            </div>
+
+            <div id="quiz-finish" style="display:none;">
+                <h2>Quiz Completed!</h2>
+                <p id="final-score"></p>
+                <button type="button" id="retry-quiz">Try Again</button>
+            </div>
+        </section>
+
+        <div class="lesson-bottom-nav">
+            <a href="/">← Back to Home</a>
+            <a href="{% url 'module2' %}">Next Module →</a>
+        </div>
+
+    </main>
+</div>
+
+<footer>
+    <p>© 2026 DataSphere | Learn Data. Discover Insights.</p>
+</footer>
+
+<script>
+const questions = [
+    {
+        question: "What is the main purpose of Data Science?",
+        options: [
+            "To design websites",
+            "To extract useful insights from data",
+            "To create animations",
+            "To repair computers"
+        ],
+        answer: 1,
+        explanation: "Data Science transforms data into meaningful insights that support decisions."
+    },
+    {
+        question: "Which of these is an important component of Data Science?",
+        options: [
+            "Statistics",
+            "Painting",
+            "Music production",
+            "Video editing"
+        ],
+        answer: 0,
+        explanation: "Statistics helps analyze data and identify patterns."
+    },
+    {
+        question: "Which stage comes after Data Collection in the lifecycle?",
+        options: [
+            "Deployment",
+            "Evaluation",
+            "Data Cleaning",
+            "Model Building"
+        ],
+        answer: 2,
+        explanation: "Data is cleaned to correct errors and handle missing values before analysis."
+    },
+    {
+        question: "Which of the following is structured data?",
+        options: [
+            "A video recording",
+            "A photograph",
+            "An audio clip",
+            "A table of student marks"
+        ],
+        answer: 3,
+        explanation: "A table of student marks is organized into rows and columns."
+    },
+    {
+        question: "Which technique helps discover patterns in large datasets?",
+        options: [
+            "Data Mining",
+            "Web Designing",
+            "Word Processing",
+            "Photo Editing"
+        ],
+        answer: 0,
+        explanation: "Data Mining discovers useful patterns and relationships in datasets."
+    }
+];
+
+let currentQuestion = 0;
+let score = 0;
+let answered = false;
+
+const questionText = document.getElementById("question-text");
+const answerOptions = document.getElementById("answer-options");
+const quizResult = document.getElementById("quiz-result");
+const progress = document.getElementById("quiz-progress");
+const nextButton = document.getElementById("next-question");
+
+function showQuestion() {
+    answered = false;
+    const q = questions[currentQuestion];
+
+    progress.textContent = `Question ${currentQuestion + 1} of ${questions.length}`;
+    questionText.textContent = q.question;
+    quizResult.textContent = "";
+    nextButton.style.display = "none";
+    answerOptions.innerHTML = "";
+
+    q.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = `${String.fromCharCode(65 + index)}. ${option}`;
+
+        button.addEventListener("click", () => checkAnswer(index, button));
+        answerOptions.appendChild(button);
+    });
+}
+
+function checkAnswer(selected, selectedButton) {
+    if (answered) return;
+    answered = true;
+
+    const q = questions[currentQuestion];
+    const buttons = answerOptions.querySelectorAll("button");
+
+    buttons.forEach(button => button.disabled = true);
+
+    if (selected === q.answer) {
+        score++;
+        quizResult.textContent = "Correct! " + q.explanation;
+        quizResult.style.color = "#4ade80";
+        selectedButton.style.borderColor = "#4ade80";
+    } else {
+        quizResult.textContent = "Not quite. " + q.explanation;
+        quizResult.style.color = "#fca5a5";
+        buttons[q.answer].style.borderColor = "#4ade80";
+        selectedButton.style.borderColor = "#f87171";
+    }
+
+    nextButton.style.display = "block";
+}
+
+nextButton.addEventListener("click", () => {
+    currentQuestion++;
+
+    if (currentQuestion < questions.length) {
+        showQuestion();
+    } else {
+        document.getElementById("question-area").style.display = "none";
+        document.getElementById("quiz-finish").style.display = "block";
+        progress.textContent = "All questions completed";
+        document.getElementById("final-score").textContent =
+            `You scored ${score} out of ${questions.length}!`;
+    }
+});
+
+document.getElementById("retry-quiz").addEventListener("click", () => {
+    currentQuestion = 0;
+    score = 0;
+    document.getElementById("question-area").style.display = "block";
+    document.getElementById("quiz-finish").style.display = "none";
+    showQuestion();
+});
+
+showQuestion();
+</script>
+
+<script src="{% static 'classroom/script.js' %}"></script>
+
+</body>
+</html>
