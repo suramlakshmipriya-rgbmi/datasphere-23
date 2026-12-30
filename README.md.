@@ -1,0 +1,74 @@
+# DataSphere – Interactive Data Science Learning Platform
+
+## About the Project
+
+DataSphere is a Django-based interactive learning platform designed to help students learn the fundamentals of Data Science through structured lessons and interactive quizzes.
+
+## Features
+
+- Student registration and login
+- Personalized student dashboard
+- Interactive Data Science learning modules
+- Python fundamentals
+- Introduction to NumPy and Pandas
+- Interactive quizzes with scores and explanations
+- Responsive and user-friendly interface
+
+## Technologies Used
+
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- SQLite
+
+## Project Modules
+
+**Module 1:** Introduction to Data Science
+
+**Module 2:** Python for Data Science
+
+## Installation and Setup
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/suramlakshmipriya-rgbmi/datasphere-23.git
+   ```
+
+2. Open the project folder.
+
+3. Install the dependencies:
+
+   ```bash
+   python -m pip install django python-dotenv
+   ```
+
+4. Create a `.env` file in the project root and add:
+
+   ```env
+   SECRET_KEY=your_django_secret_key
+   ```
+
+5. Apply database migrations:
+
+   ```bash
+   python manage.py migrate
+   ```
+
+6. Start the development server:
+
+   ```bash
+   python manage.py runserver
+   ```
+
+7. Open `http://127.0.0.1:8000/` in your browser.
+
+## Project Status
+
+Developed as an academic mini project.
+
+---
+
+**DataSphere – Learn Data Science Interactively.**
